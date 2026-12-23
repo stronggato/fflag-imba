@@ -1,0 +1,6 @@
+{
+  "DFIntMinClientSimulationRadius": "2147000000",
+  "DFIntMinimalSimRadiusBuffer": "2147000000",
+  "DFIntMaxClientSimulationRadius": "2147000000",
+  "DFFlagDebugPhysicsSenderDoesNotShrinkSimRadius": "True"
+}

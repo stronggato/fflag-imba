@@ -1,0 +1,5 @@
+{
+  "DFIntS2PhysicsSenderRate": "-30",
+  "DFIntGameNetPVHeaderTranslationZeroCutoffExponent": "10",
+  "DFIntMaxMissedWorldStepsRemembered": "1000"
+}

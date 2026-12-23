@@ -1,0 +1,6 @@
+{
+  "DFIntDebugFRMQualityLevelOverride": "1",
+  "FIntFRMMinGrassDistance": "0",
+  "FIntFRMMaxGrassDistance": "0",
+  "FIntTerrainArraySliceSize": "4"
+}

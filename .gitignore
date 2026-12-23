@@ -1,0 +1,5 @@
+*.token
+*.secret
+.env
+fflagshex.json
+FVariables.txt

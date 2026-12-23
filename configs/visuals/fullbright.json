@@ -1,0 +1,7 @@
+{
+  "FFlagDebugForceRealisticLightAttenuation": "True",
+  "DFFlagDebugPauseVoxelizer": "True",
+  "FIntRenderShadowmapBias": "-1",
+  "FIntFRMMinGrassDistance": "0",
+  "FIntFRMMaxGrassDistance": "0"
+}

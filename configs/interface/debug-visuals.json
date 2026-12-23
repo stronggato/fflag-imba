@@ -1,0 +1,5 @@
+{
+  "DFFlagDebugDrawBroadPhaseAABBs": "True",
+  "DFFlagDebugDrawBvhNodes": "True",
+  "FFlagDebugHumanoidRendering": "True"
+}
