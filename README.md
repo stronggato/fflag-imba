@@ -3945,6 +3945,10 @@ Visual rendering, lighting, terrain, mesh and texture controls.
 - [`performance-all.json`](configs/performance-all.json)
 - [`debug-all.json`](configs/debug-all.json)
 
+## Verification
+
+Detailed provenance and confidence mapping: [`sources/VERIFICATION.md`](sources/VERIFICATION.md).
+
 ## Sources
 
 - Vexor dump: https://getvexor.fyi/fflagshex.json

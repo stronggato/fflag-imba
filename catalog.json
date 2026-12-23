@@ -10,7 +10,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable clo d. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -19,7 +21,9 @@
       "value": "True",
       "effect": "Engine toggle related to move prerender. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -28,7 +32,9 @@
       "value": "True",
       "effect": "Engine toggle related to move prerender v2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -37,7 +43,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug texture pack. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -46,7 +54,9 @@
       "value": "True",
       "effect": "Engine toggle related to terrain water flow. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -55,7 +65,9 @@
       "value": "True",
       "effect": "Engine toggle related to render material occ. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -64,7 +76,9 @@
       "value": "True",
       "effect": "Engine toggle related to slow down rendering. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -73,7 +87,9 @@
       "value": "True",
       "effect": "Engine toggle related to texture pack occ map. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -82,7 +98,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug load render doc. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -91,7 +109,9 @@
       "value": "True",
       "effect": "Engine toggle related to render stars as quads. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -100,7 +120,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug draw lo dextents. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -109,7 +131,9 @@
       "value": "True",
       "effect": "Engine toggle related to flat mid phase terrain. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -118,7 +142,9 @@
       "value": "True",
       "effect": "Engine toggle related to render enable multi ve. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -127,7 +153,9 @@
       "value": "True",
       "effect": "Engine toggle related to render hbao normal bias. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -136,7 +164,9 @@
       "value": "True",
       "effect": "Engine toggle related to render water demote shq. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -145,7 +175,9 @@
       "value": "True",
       "effect": "Engine toggle related to shadow fvalues enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -154,7 +186,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable mesh preloading. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -163,7 +197,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable bake to mesh async. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -172,7 +208,9 @@
       "value": "True",
       "effect": "Engine toggle related to render api979 property3. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -181,7 +219,9 @@
       "value": "True",
       "effect": "Engine toggle related to render api979 streaming. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -190,7 +230,9 @@
       "value": "True",
       "effect": "Engine toggle related to terrain virtual texture. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -199,7 +241,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable mesh preloading2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -208,7 +252,9 @@
       "value": "True",
       "effect": "Engine toggle related to tm2 mark shadow textures. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -217,7 +263,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable segment mesh async. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -226,7 +274,9 @@
       "value": "True",
       "effect": "Engine toggle related to render pipeline skinning. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -235,7 +285,9 @@
       "value": "True",
       "effect": "Engine toggle related to render time scale enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -244,7 +296,9 @@
       "value": "True",
       "effect": "Engine toggle related to fix texture preload index. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -253,7 +307,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable material generator. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -262,7 +318,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable texture generator2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -271,7 +329,9 @@
       "value": "True",
       "effect": "Engine toggle related to fix mesh part head textures. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -280,7 +340,9 @@
       "value": "True",
       "effect": "Engine toggle related to terrain editor generation. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -289,7 +351,9 @@
       "value": "True",
       "effect": "Engine toggle related to terrain submesh occlusion. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -298,7 +362,9 @@
       "value": "True",
       "effect": "Engine toggle related to terrain vt bypass feedback. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -307,7 +373,9 @@
       "value": "True",
       "effect": "Engine toggle related to texture pack uvtransform2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -316,7 +384,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug draw occlusion paths. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -325,7 +395,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug render letter boxing. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -334,7 +406,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable texture preloading. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -343,7 +417,9 @@
       "value": "True",
       "effect": "Engine toggle related to dmctcapture terrain deltas. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -352,7 +428,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug render terrain shadow. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -361,7 +439,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sashow texture pack id. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -370,7 +450,9 @@
       "value": "True",
       "effect": "Engine toggle related to force off shadow for quest vr. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -379,7 +461,9 @@
       "value": "True",
       "effect": "Engine toggle related to render color correction lut. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -388,7 +472,9 @@
       "value": "True",
       "effect": "Engine toggle related to render performance overlay. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -397,7 +483,9 @@
       "value": "True",
       "effect": "Engine toggle related to render queue sort by nearest. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -406,7 +494,9 @@
       "value": "True",
       "effect": "Engine toggle related to terrain chunk geometry pool. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -415,7 +505,9 @@
       "value": "True",
       "effect": "Engine toggle related to create texture async enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -424,7 +516,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug check render threading. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -433,7 +527,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug terrain dont flip quads. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -442,7 +538,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug terrain force hqshader. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -451,7 +549,9 @@
       "value": "True",
       "effect": "Engine toggle related to defer render selection reset. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -460,7 +560,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable navmesh thread yield3. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -469,7 +571,9 @@
       "value": "True",
       "effect": "Engine toggle related to fix slow down rendering timer. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -478,7 +582,9 @@
       "value": "True",
       "effect": "Engine toggle related to offscreen rendering enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -487,7 +593,9 @@
       "value": "True",
       "effect": "Engine toggle related to render light index texture2 d. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -496,7 +604,9 @@
       "value": "True",
       "effect": "Engine toggle related to render particle warp texture. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -505,7 +615,9 @@
       "value": "True",
       "effect": "Engine toggle related to texture pack propset version. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -514,7 +626,9 @@
       "value": "True",
       "effect": "Engine toggle related to video display fix rect render. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -523,7 +637,9 @@
       "value": "True",
       "effect": "Engine toggle related to render constant fog at low ql3. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -532,7 +648,9 @@
       "value": "True",
       "effect": "Engine toggle related to slim enable shadow upload cap. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -541,7 +659,9 @@
       "value": "True",
       "effect": "Engine toggle related to slim rendering upd cframe opt. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -550,7 +670,9 @@
       "value": "True",
       "effect": "Engine toggle related to video2 force render strategy. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -559,7 +681,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug lightgrid cpuforce sync. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -568,7 +692,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug rendering skip settling. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -577,7 +703,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable export mesh to glb async. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Visuals",
@@ -586,7 +714,9 @@
       "value": "True",
       "effect": "Engine toggle related to preload texture items option4. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -595,7 +725,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim dcd enable lar6. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -604,7 +736,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable navigation v2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -613,7 +747,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim primal exact c. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -622,7 +758,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim raycast stats. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -631,7 +769,9 @@
       "value": "True",
       "effect": "Enables humanoid rendering diagnostics and adornments.",
       "status": "Community reported",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Dthesle/RBXFFLAGS README: Humanoid rendering UI",
+      "confidence": "community-reported"
     },
     {
       "category": "Physics",
@@ -640,7 +780,9 @@
       "value": "True",
       "effect": "Engine toggle related to physics new spanning tree. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -649,7 +791,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim shapecast stats. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -658,7 +802,9 @@
       "value": "True",
       "effect": "Engine toggle related to render particles async sim. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -667,7 +813,9 @@
       "value": "True",
       "effect": "Engine toggle related to rbx transport physics clock. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -676,7 +824,9 @@
       "value": "True",
       "effect": "Engine toggle related to aurora limit60 hz render sim. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -685,7 +835,9 @@
       "value": "True",
       "effect": "Engine toggle related to humanoid profiling enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -694,7 +846,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim adaptive enable eight dt. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -703,7 +857,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug voxelizer disable simd. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -712,7 +868,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim csg enable split apart api. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -721,7 +879,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim reject disabled tool weld. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -730,7 +890,9 @@
       "value": "True",
       "effect": "Engine toggle related to isrpeer scoped physics synch2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -739,7 +901,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim adaptive disable debounce. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -748,7 +912,9 @@
       "value": "True",
       "effect": "Engine toggle related to tag rule physics scope enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -757,7 +923,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim solver align2 axes gs. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -766,7 +934,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim adaptive enable60 hz parts. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -775,7 +945,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim csgrefactor physics data3. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -784,7 +956,9 @@
       "value": "True",
       "effect": "Engine toggle related to use physics for emote auto turn. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -793,7 +967,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable ads raycast face support. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -802,7 +978,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug draw collision summaries. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -811,7 +989,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim disable warm starting. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -820,7 +1000,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim levitation normal pd2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -829,7 +1011,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim primal profile labels. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -838,7 +1022,9 @@
       "value": "True",
       "effect": "Engine toggle related to humanoid replicate simulated2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -847,7 +1033,9 @@
       "value": "True",
       "effect": "Engine toggle related to humanoid scale tight write gate. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -856,7 +1044,9 @@
       "value": "True",
       "effect": "Engine toggle related to voxelizer disable terrain simd. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -865,7 +1055,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug do not load humanoid sounds. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -874,7 +1066,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim solver water contact forces2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -883,7 +1077,9 @@
       "value": "True",
       "effect": "Engine toggle related to simplify camera try zoom extents. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -892,7 +1088,9 @@
       "value": "True",
       "effect": "Engine toggle related to fix transparent humanoid overlay. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -901,7 +1099,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim move events to fixed step. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -910,7 +1110,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim primal force240 hz parts. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -919,7 +1121,9 @@
       "value": "True",
       "effect": "Engine toggle related to aurora ignore non root part physics. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -928,7 +1132,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug humanoid new physics enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -937,7 +1143,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim csglarge asset enable fallback. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -946,7 +1154,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim enable physics activity sensor. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -955,7 +1165,9 @@
       "value": "True",
       "effect": "Engine toggle related to humanoid skip mesh part joint offset. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -964,7 +1176,9 @@
       "value": "True",
       "effect": "Engine toggle related to pclrefactor fix r6 missing humanoid. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -973,7 +1187,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim primal full position error. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -982,7 +1198,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug simulate exception at startup. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -991,7 +1209,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug terrain simplified sdfmesher. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1000,7 +1220,9 @@
       "value": "True",
       "effect": "Engine toggle related to early return for physics properties. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1009,7 +1231,9 @@
       "value": "True",
       "effect": "Engine toggle related to humanoid rig description debug draw. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1018,7 +1242,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim editable mesh disable rendering. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1027,7 +1253,9 @@
       "value": "True",
       "effect": "Engine toggle related to weld rigid enable skinning property. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1036,7 +1264,9 @@
       "value": "True",
       "effect": "Engine toggle related to use fixed simulation default enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1045,7 +1275,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim ldlprogram print exec stats. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1054,7 +1286,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim primal convergence logging. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1063,7 +1297,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug simulate exception at shutdown. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1072,7 +1308,9 @@
       "value": "True",
       "effect": "Engine toggle related to partially compress physics packets2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1081,7 +1319,9 @@
       "value": "True",
       "effect": "Engine toggle related to sim editable image disable rendering. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1090,7 +1330,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim force adaptive time stepping. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1099,7 +1341,9 @@
       "value": "True",
       "effect": "Engine toggle related to fix humanoid name occlusion cache time. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1108,7 +1352,9 @@
       "value": "True",
       "effect": "Engine toggle related to replace physics stats when isrenabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1117,7 +1363,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim disable sorand force damping. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Physics",
@@ -1126,7 +1374,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug sim ldlprogram print build stats. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1135,7 +1385,9 @@
       "value": "True",
       "effect": "Engine toggle related to expchat878. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1144,7 +1396,9 @@
       "value": "True",
       "effect": "Engine toggle related to voice chat4. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1153,7 +1407,9 @@
       "value": "True",
       "effect": "Engine toggle related to no op chat api. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1162,7 +1418,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug safe chat. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1171,7 +1429,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable gui dev env. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1180,7 +1440,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable require rbx. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1189,7 +1451,9 @@
       "value": "True",
       "effect": "Engine toggle related to user camera toggle. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1198,7 +1462,9 @@
       "value": "True",
       "effect": "Engine toggle related to scmget chat groups. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1207,7 +1473,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug dont render ui. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1216,7 +1484,9 @@
       "value": "True",
       "effect": "Engine toggle related to new camera controls. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1225,7 +1495,9 @@
       "value": "True",
       "effect": "Engine toggle related to use voice attention. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1234,7 +1506,9 @@
       "value": "True",
       "effect": "Engine toggle related to user camera input dt. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1243,7 +1517,9 @@
       "value": "True",
       "effect": "Engine toggle related to relative gui enable5. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1252,7 +1528,9 @@
       "value": "True",
       "effect": "Engine toggle related to user vrcamera zoom fix. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1261,7 +1539,9 @@
       "value": "True",
       "effect": "Engine toggle related to user vrfollow camera2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1270,7 +1550,9 @@
       "value": "True",
       "effect": "Engine toggle related to badges write disabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1279,7 +1561,9 @@
       "value": "True",
       "effect": "Engine toggle related to support ortho camera4. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1288,7 +1572,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable cross exp voice3. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1297,7 +1583,9 @@
       "value": "True",
       "effect": "Engine toggle related to upgrade camera on paste. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1306,7 +1594,9 @@
       "value": "True",
       "effect": "Engine toggle related to user vrvehicle camera2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1315,7 +1605,9 @@
       "value": "True",
       "effect": "Engine toggle related to voice force run on leave. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1324,7 +1616,9 @@
       "value": "True",
       "effect": "Engine toggle related to chat reconcile access2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1333,7 +1627,9 @@
       "value": "True",
       "effect": "Engine toggle related to bubble chat settings api. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1342,7 +1638,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable avatar creation5. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1351,7 +1649,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable camera by default. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1360,7 +1660,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable font subsystem14. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1369,7 +1671,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable quick game launch. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1378,7 +1682,9 @@
       "value": "True",
       "effect": "Engine toggle related to user chat validate first. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1387,7 +1693,9 @@
       "value": "True",
       "effect": "Engine toggle related to voice fix rejoin failure. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1396,7 +1704,9 @@
       "value": "True",
       "effect": "Engine toggle related to voice handle sfu details. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1405,7 +1715,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable require rbx lib mp. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1414,7 +1726,9 @@
       "value": "True",
       "effect": "Engine toggle related to uitexture uncompressed. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1423,7 +1737,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug force chat disabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1432,7 +1748,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable system font check2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1441,7 +1759,9 @@
       "value": "True",
       "effect": "Engine toggle related to support ortho camera api2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1450,7 +1770,9 @@
       "value": "True",
       "effect": "Engine toggle related to text chat receive policy2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1459,7 +1781,9 @@
       "value": "True",
       "effect": "Engine toggle related to text chat window use cache. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1468,7 +1792,9 @@
       "value": "True",
       "effect": "Engine toggle related to user remove the camera api. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1477,7 +1803,9 @@
       "value": "True",
       "effect": "Engine toggle related to voice chat domain 194846. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1486,7 +1814,9 @@
       "value": "True",
       "effect": "Engine toggle related to voice chat sdp template v2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1495,7 +1825,9 @@
       "value": "True",
       "effect": "Engine toggle related to voice disconnect signals. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1504,7 +1836,9 @@
       "value": "True",
       "effect": "Engine toggle related to voice stream switching17. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1513,7 +1847,9 @@
       "value": "True",
       "effect": "Engine toggle related to voice use web rtcsession6. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1522,7 +1858,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug voice chat posion v1. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1531,7 +1869,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug voice profiler tags. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1540,7 +1880,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable text chat presets9. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1549,7 +1891,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug voice chat roblox cli. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1558,7 +1902,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable web view params type. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1567,7 +1913,9 @@
       "value": "True",
       "effect": "Engine toggle related to moments user voice capture. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1576,7 +1924,9 @@
       "value": "True",
       "effect": "Engine toggle related to user current camera update. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1585,7 +1935,9 @@
       "value": "True",
       "effect": "Engine toggle related to badge service enable stats. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1594,7 +1946,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug fmod use voice driver. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1603,7 +1957,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable in exp chat rewrite3. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1612,7 +1968,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable in exp chat summary6. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Interface",
@@ -1621,7 +1979,9 @@
       "value": "True",
       "effect": "Engine toggle related to uitexture pick mip levels2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1630,7 +1990,9 @@
       "value": "True",
       "effect": "Enables the client FPS display.",
       "status": "Community reported",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Dthesle/RBXFFLAGS README: Display FPS",
+      "confidence": "community-reported"
     },
     {
       "category": "Performance",
@@ -1639,7 +2001,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable preloading. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1648,7 +2012,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug lr disable cache. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1657,7 +2023,9 @@
       "value": "True",
       "effect": "Engine toggle related to cache is layers enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1666,7 +2034,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable fpsand frame time. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1675,7 +2045,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable sound preloading. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1684,7 +2056,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable dmctwarm start job. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1693,7 +2067,9 @@
       "value": "True",
       "effect": "Engine toggle related to log enable job segment sink2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1702,7 +2078,9 @@
       "value": "True",
       "effect": "Engine toggle related to add client fps data to tracer. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1711,7 +2089,9 @@
       "value": "True",
       "effect": "Engine toggle related to task scheduler heap compact. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1720,7 +2100,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable preloaded from cache5. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1729,7 +2111,9 @@
       "value": "True",
       "effect": "Engine toggle related to lc cache opt default enabled4. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1738,7 +2122,9 @@
       "value": "True",
       "effect": "Engine toggle related to task scheduler pin arbiters2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1747,7 +2133,9 @@
       "value": "True",
       "effect": "Engine toggle related to audio get world cframe enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1756,7 +2144,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug force streaming enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1765,7 +2155,9 @@
       "value": "True",
       "effect": "Engine toggle related to file cache disable file buffer. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1774,7 +2166,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable stream out to disk8. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1783,7 +2177,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable net asset proxies cache3. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1792,7 +2188,9 @@
       "value": "True",
       "effect": "Engine toggle related to animation clip mem cache enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1801,7 +2199,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable in experience rbxm cache2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1810,7 +2210,9 @@
       "value": "True",
       "effect": "Engine toggle related to task scheduler detach arbiters4. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1819,7 +2221,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug graphics enable wireframe. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1828,7 +2232,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug force base part cache always. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1837,7 +2243,9 @@
       "value": "True",
       "effect": "Engine toggle related to force compressed flag cache write. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1846,7 +2254,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable pending receipts polling job. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1855,7 +2265,9 @@
       "value": "True",
       "effect": "Engine toggle related to task scheduler platform default fps. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1864,7 +2276,9 @@
       "value": "True",
       "effect": "Engine toggle related to add timer to client fps data in tracer. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1873,7 +2287,9 @@
       "value": "True",
       "effect": "Engine toggle related to audio speech to text enable streaming. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1882,7 +2298,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable streamline annotations. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1891,7 +2309,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable dmctparallel property writes. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1900,7 +2320,9 @@
       "value": "True",
       "effect": "Engine toggle related to asset preloading url version enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1909,7 +2331,9 @@
       "value": "True",
       "effect": "Engine toggle related to frmenable external frame time target. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1918,7 +2342,9 @@
       "value": "True",
       "effect": "Engine toggle related to disable solver ldlcache memory v2 stat. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1927,7 +2353,9 @@
       "value": "True",
       "effect": "Engine toggle related to lua app games page preloading disabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Performance",
@@ -1936,7 +2364,9 @@
       "value": "True",
       "effect": "Engine toggle related to asset preloading url version enabled2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -1945,7 +2375,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug disable drs. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -1954,7 +2386,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug draw enable. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -1963,7 +2397,9 @@
       "value": "True",
       "effect": "Engine toggle related to input debug enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -1972,7 +2408,9 @@
       "value": "True",
       "effect": "Draws broad-volume hierarchy nodes used by collision queries.",
       "status": "Community reported",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Dthesle/RBXFFLAGS README: Humanoid Outline (complex)",
+      "confidence": "community-reported"
     },
     {
       "category": "Debug",
@@ -1981,7 +2419,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug force aniso off. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -1990,7 +2430,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug adorns disabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -1999,7 +2441,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug disable codegen. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2008,7 +2452,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug draw block names. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2017,7 +2463,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug rrforce eligible. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2026,7 +2474,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug draw3d audio info. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2035,7 +2485,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable vremulator. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2044,7 +2496,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug force generate hsr. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2053,7 +2507,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug draw flat mid phase. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2062,7 +2518,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug slim force show slim. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2071,7 +2529,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug nano profiler enable. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2080,7 +2540,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug force packet hashes2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2089,7 +2551,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable aurora service. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2098,7 +2562,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug force adaptive radius. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2107,7 +2573,9 @@
       "value": "True",
       "effect": "Engine toggle related to enable collection debugger. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2116,7 +2584,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug aurora force try again. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2125,7 +2595,9 @@
       "value": "True",
       "effect": "Draws broad-phase physics bounding boxes for debugging.",
       "status": "Community reported",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Dthesle/RBXFFLAGS README: Humanoid Outline",
+      "confidence": "community-reported"
     },
     {
       "category": "Debug",
@@ -2134,7 +2606,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable close fmod logs. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2143,7 +2617,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable phase tracking. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2152,7 +2628,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable romark service. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2161,7 +2639,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug draw nav truss climbing. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2170,7 +2650,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable bootcamp plugin. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2179,7 +2661,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug stratus force eligible. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2188,7 +2672,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug disable180 degree flip. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2197,7 +2683,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug disable script timeout. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2206,7 +2694,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug network profiler force. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2215,7 +2705,9 @@
       "value": "True",
       "effect": "Engine toggle related to visualize levitation forces. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2224,7 +2716,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable example protocol. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2233,7 +2727,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug force set inspector mode. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2242,7 +2738,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug graphics disable open gl. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2251,7 +2749,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug graphics disable vulkan. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2260,7 +2760,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug script coverage enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2269,7 +2771,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug script profiler enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2278,7 +2782,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug draw volumetric emitter. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2287,7 +2793,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug draw volumetric panning. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2296,7 +2804,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable timeline profiler. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2305,7 +2815,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug script debugging enabled. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2314,7 +2826,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug vulkan disable pre rotate. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2323,7 +2837,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug disable vtnoise blending. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2332,7 +2848,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug enable remote profiling2. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     },
     {
       "category": "Debug",
@@ -2341,7 +2859,9 @@
       "value": "True",
       "effect": "Engine toggle related to debug video enable ixp playlist. The exact gameplay effect is build- and experience-dependent.",
       "status": "Name-derived; runtime unverified",
-      "scope": "Client-side"
+      "scope": "Client-side",
+      "source": "Roblox Client Tracker name + Vexor build membership",
+      "confidence": "name-derived"
     }
   ]
 }
