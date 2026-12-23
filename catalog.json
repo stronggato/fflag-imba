@@ -1,0 +1,2347 @@
+{
+  "build": "version-c1f9d027352b4852",
+  "source": "https://getvexor.fyi/fflagshex.json",
+  "count": 260,
+  "entries": [
+    {
+      "category": "Visuals",
+      "name": "DFFlagEnableCLoD",
+      "title": "Enable clo d",
+      "value": "True",
+      "effect": "Engine toggle related to enable clo d. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagMovePrerender",
+      "title": "Move prerender",
+      "value": "True",
+      "effect": "Engine toggle related to move prerender. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagMovePrerenderV2",
+      "title": "Move prerender v2",
+      "value": "True",
+      "effect": "Engine toggle related to move prerender v2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDebugTexturePack",
+      "title": "Debug texture pack",
+      "value": "True",
+      "effect": "Engine toggle related to debug texture pack. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagTerrainWaterFlow",
+      "title": "Terrain water flow",
+      "value": "True",
+      "effect": "Engine toggle related to terrain water flow. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderMaterialOcc",
+      "title": "Render material occ",
+      "value": "True",
+      "effect": "Engine toggle related to render material occ. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagSlowDownRendering",
+      "title": "Slow down rendering",
+      "value": "True",
+      "effect": "Engine toggle related to slow down rendering. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagTexturePackOccMap",
+      "title": "Texture pack occ map",
+      "value": "True",
+      "effect": "Engine toggle related to texture pack occ map. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDebugLoadRenderDoc",
+      "title": "Debug load render doc",
+      "value": "True",
+      "effect": "Engine toggle related to debug load render doc. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderStarsAsQuads",
+      "title": "Render stars as quads",
+      "value": "True",
+      "effect": "Engine toggle related to render stars as quads. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDebugDrawLoDExtents",
+      "title": "Debug draw lo dextents",
+      "value": "True",
+      "effect": "Engine toggle related to debug draw lo dextents. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagFlatMidPhaseTerrain",
+      "title": "Flat mid phase terrain",
+      "value": "True",
+      "effect": "Engine toggle related to flat mid phase terrain. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderEnableMultiVE",
+      "title": "Render enable multi ve",
+      "value": "True",
+      "effect": "Engine toggle related to render enable multi ve. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderHbaoNormalBias",
+      "title": "Render hbao normal bias",
+      "value": "True",
+      "effect": "Engine toggle related to render hbao normal bias. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderWaterDemoteSHQ",
+      "title": "Render water demote shq",
+      "value": "True",
+      "effect": "Engine toggle related to render water demote shq. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagShadowFValuesEnabled",
+      "title": "Shadow fvalues enabled",
+      "value": "True",
+      "effect": "Engine toggle related to shadow fvalues enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagEnableMeshPreloading",
+      "title": "Enable mesh preloading",
+      "value": "True",
+      "effect": "Engine toggle related to enable mesh preloading. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagEnableBakeToMeshAsync",
+      "title": "Enable bake to mesh async",
+      "value": "True",
+      "effect": "Engine toggle related to enable bake to mesh async. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderAPI979Property3",
+      "title": "Render api979 property3",
+      "value": "True",
+      "effect": "Engine toggle related to render api979 property3. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderAPI979Streaming",
+      "title": "Render api979 streaming",
+      "value": "True",
+      "effect": "Engine toggle related to render api979 streaming. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagTerrainVirtualTexture",
+      "title": "Terrain virtual texture",
+      "value": "True",
+      "effect": "Engine toggle related to terrain virtual texture. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagEnableMeshPreloading2",
+      "title": "Enable mesh preloading2",
+      "value": "True",
+      "effect": "Engine toggle related to enable mesh preloading2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagTM2MarkShadowTextures",
+      "title": "Tm2 mark shadow textures",
+      "value": "True",
+      "effect": "Engine toggle related to tm2 mark shadow textures. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagEnableSegmentMeshAsync",
+      "title": "Enable segment mesh async",
+      "value": "True",
+      "effect": "Engine toggle related to enable segment mesh async. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderPipelineSkinning",
+      "title": "Render pipeline skinning",
+      "value": "True",
+      "effect": "Engine toggle related to render pipeline skinning. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderTimeScaleEnabled",
+      "title": "Render time scale enabled",
+      "value": "True",
+      "effect": "Engine toggle related to render time scale enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagFixTexturePreloadIndex",
+      "title": "Fix texture preload index",
+      "value": "True",
+      "effect": "Engine toggle related to fix texture preload index. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagEnableMaterialGenerator",
+      "title": "Enable material generator",
+      "value": "True",
+      "effect": "Engine toggle related to enable material generator. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagEnableTextureGenerator2",
+      "title": "Enable texture generator2",
+      "value": "True",
+      "effect": "Engine toggle related to enable texture generator2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagFixMeshPartHeadTextures",
+      "title": "Fix mesh part head textures",
+      "value": "True",
+      "effect": "Engine toggle related to fix mesh part head textures. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagTerrainEditorGeneration",
+      "title": "Terrain editor generation",
+      "value": "True",
+      "effect": "Engine toggle related to terrain editor generation. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagTerrainSubmeshOcclusion",
+      "title": "Terrain submesh occlusion",
+      "value": "True",
+      "effect": "Engine toggle related to terrain submesh occlusion. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagTerrainVtBypassFeedback",
+      "title": "Terrain vt bypass feedback",
+      "value": "True",
+      "effect": "Engine toggle related to terrain vt bypass feedback. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagTexturePackUVTransform2",
+      "title": "Texture pack uvtransform2",
+      "value": "True",
+      "effect": "Engine toggle related to texture pack uvtransform2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagDebugDrawOcclusionPaths",
+      "title": "Debug draw occlusion paths",
+      "value": "True",
+      "effect": "Engine toggle related to debug draw occlusion paths. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagDebugRenderLetterBoxing",
+      "title": "Debug render letter boxing",
+      "value": "True",
+      "effect": "Engine toggle related to debug render letter boxing. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagEnableTexturePreloading",
+      "title": "Enable texture preloading",
+      "value": "True",
+      "effect": "Engine toggle related to enable texture preloading. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDMCTCaptureTerrainDeltas",
+      "title": "Dmctcapture terrain deltas",
+      "value": "True",
+      "effect": "Engine toggle related to dmctcapture terrain deltas. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDebugRenderTerrainShadow",
+      "title": "Debug render terrain shadow",
+      "value": "True",
+      "effect": "Engine toggle related to debug render terrain shadow. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDebugSAShowTexturePackId",
+      "title": "Debug sashow texture pack id",
+      "value": "True",
+      "effect": "Engine toggle related to debug sashow texture pack id. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagForceOffShadowForQuestVR",
+      "title": "Force off shadow for quest vr",
+      "value": "True",
+      "effect": "Engine toggle related to force off shadow for quest vr. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderColorCorrectionLUT",
+      "title": "Render color correction lut",
+      "value": "True",
+      "effect": "Engine toggle related to render color correction lut. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderPerformanceOverlay",
+      "title": "Render performance overlay",
+      "value": "True",
+      "effect": "Engine toggle related to render performance overlay. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderQueueSortByNearest",
+      "title": "Render queue sort by nearest",
+      "value": "True",
+      "effect": "Engine toggle related to render queue sort by nearest. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagTerrainChunkGeometryPool",
+      "title": "Terrain chunk geometry pool",
+      "value": "True",
+      "effect": "Engine toggle related to terrain chunk geometry pool. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagCreateTextureAsyncEnabled",
+      "title": "Create texture async enabled",
+      "value": "True",
+      "effect": "Engine toggle related to create texture async enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDebugCheckRenderThreading",
+      "title": "Debug check render threading",
+      "value": "True",
+      "effect": "Engine toggle related to debug check render threading. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDebugTerrainDontFlipQuads",
+      "title": "Debug terrain dont flip quads",
+      "value": "True",
+      "effect": "Engine toggle related to debug terrain dont flip quads. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDebugTerrainForceHQShader",
+      "title": "Debug terrain force hqshader",
+      "value": "True",
+      "effect": "Engine toggle related to debug terrain force hqshader. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDeferRenderSelectionReset",
+      "title": "Defer render selection reset",
+      "value": "True",
+      "effect": "Engine toggle related to defer render selection reset. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagEnableNavmeshThreadYield3",
+      "title": "Enable navmesh thread yield3",
+      "value": "True",
+      "effect": "Engine toggle related to enable navmesh thread yield3. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagFixSlowDownRenderingTimer",
+      "title": "Fix slow down rendering timer",
+      "value": "True",
+      "effect": "Engine toggle related to fix slow down rendering timer. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagOffscreenRenderingEnabled",
+      "title": "Offscreen rendering enabled",
+      "value": "True",
+      "effect": "Engine toggle related to offscreen rendering enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderLightIndexTexture2D",
+      "title": "Render light index texture2 d",
+      "value": "True",
+      "effect": "Engine toggle related to render light index texture2 d. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagRenderParticleWarpTexture",
+      "title": "Render particle warp texture",
+      "value": "True",
+      "effect": "Engine toggle related to render particle warp texture. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagTexturePackPropsetVersion",
+      "title": "Texture pack propset version",
+      "value": "True",
+      "effect": "Engine toggle related to texture pack propset version. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagVideoDisplayFixRectRender",
+      "title": "Video display fix rect render",
+      "value": "True",
+      "effect": "Engine toggle related to video display fix rect render. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagRenderConstantFogAtLowQL3",
+      "title": "Render constant fog at low ql3",
+      "value": "True",
+      "effect": "Engine toggle related to render constant fog at low ql3. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagSlimEnableShadowUploadCap",
+      "title": "Slim enable shadow upload cap",
+      "value": "True",
+      "effect": "Engine toggle related to slim enable shadow upload cap. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagSlimRenderingUpdCFrameOpt",
+      "title": "Slim rendering upd cframe opt",
+      "value": "True",
+      "effect": "Engine toggle related to slim rendering upd cframe opt. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "DFFlagVideo2ForceRenderStrategy",
+      "title": "Video2 force render strategy",
+      "value": "True",
+      "effect": "Engine toggle related to video2 force render strategy. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDebugLightgridCPUForceSync",
+      "title": "Debug lightgrid cpuforce sync",
+      "value": "True",
+      "effect": "Engine toggle related to debug lightgrid cpuforce sync. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagDebugRenderingSkipSettling",
+      "title": "Debug rendering skip settling",
+      "value": "True",
+      "effect": "Engine toggle related to debug rendering skip settling. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagEnableExportMeshToGlbAsync",
+      "title": "Enable export mesh to glb async",
+      "value": "True",
+      "effect": "Engine toggle related to enable export mesh to glb async. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Visuals",
+      "name": "FFlagPreloadTextureItemsOption4",
+      "title": "Preload texture items option4",
+      "value": "True",
+      "effect": "Engine toggle related to preload texture items option4. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagSimDcdEnableLAR6",
+      "title": "Sim dcd enable lar6",
+      "value": "True",
+      "effect": "Engine toggle related to sim dcd enable lar6. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagEnableNavigationV2",
+      "title": "Enable navigation v2",
+      "value": "True",
+      "effect": "Engine toggle related to enable navigation v2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimPrimalExactC",
+      "title": "Debug sim primal exact c",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim primal exact c. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimRaycastStats",
+      "title": "Debug sim raycast stats",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim raycast stats. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagDebugHumanoidRendering",
+      "title": "Debug humanoid rendering",
+      "value": "True",
+      "effect": "Enables humanoid rendering diagnostics and adornments.",
+      "status": "Community reported",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagPhysicsNewSpanningTree",
+      "title": "Physics new spanning tree",
+      "value": "True",
+      "effect": "Engine toggle related to physics new spanning tree. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimShapecastStats",
+      "title": "Debug sim shapecast stats",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim shapecast stats. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagRenderParticlesAsyncSim",
+      "title": "Render particles async sim",
+      "value": "True",
+      "effect": "Engine toggle related to render particles async sim. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagRbxTransportPhysicsClock",
+      "title": "Rbx transport physics clock",
+      "value": "True",
+      "effect": "Engine toggle related to rbx transport physics clock. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagAuroraLimit60HzRenderSim",
+      "title": "Aurora limit60 hz render sim",
+      "value": "True",
+      "effect": "Engine toggle related to aurora limit60 hz render sim. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagHumanoidProfilingEnabled",
+      "title": "Humanoid profiling enabled",
+      "value": "True",
+      "effect": "Engine toggle related to humanoid profiling enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagSimAdaptiveEnableEightDt",
+      "title": "Sim adaptive enable eight dt",
+      "value": "True",
+      "effect": "Engine toggle related to sim adaptive enable eight dt. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugVoxelizerDisableSIMD",
+      "title": "Debug voxelizer disable simd",
+      "value": "True",
+      "effect": "Engine toggle related to debug voxelizer disable simd. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagSimCsgEnableSplitApartApi",
+      "title": "Sim csg enable split apart api",
+      "value": "True",
+      "effect": "Engine toggle related to sim csg enable split apart api. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagSimRejectDisabledToolWeld",
+      "title": "Sim reject disabled tool weld",
+      "value": "True",
+      "effect": "Engine toggle related to sim reject disabled tool weld. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagISRPeerScopedPhysicsSynch2",
+      "title": "Isrpeer scoped physics synch2",
+      "value": "True",
+      "effect": "Engine toggle related to isrpeer scoped physics synch2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagSimAdaptiveDisableDebounce",
+      "title": "Sim adaptive disable debounce",
+      "value": "True",
+      "effect": "Engine toggle related to sim adaptive disable debounce. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagTagRulePhysicsScopeEnabled",
+      "title": "Tag rule physics scope enabled",
+      "value": "True",
+      "effect": "Engine toggle related to tag rule physics scope enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimSolverAlign2AxesGS",
+      "title": "Debug sim solver align2 axes gs",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim solver align2 axes gs. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagSimAdaptiveEnable60HzParts",
+      "title": "Sim adaptive enable60 hz parts",
+      "value": "True",
+      "effect": "Engine toggle related to sim adaptive enable60 hz parts. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagSimCSGRefactorPhysicsData3",
+      "title": "Sim csgrefactor physics data3",
+      "value": "True",
+      "effect": "Engine toggle related to sim csgrefactor physics data3. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagUsePhysicsForEmoteAutoTurn",
+      "title": "Use physics for emote auto turn",
+      "value": "True",
+      "effect": "Engine toggle related to use physics for emote auto turn. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagEnableAdsRaycastFaceSupport",
+      "title": "Enable ads raycast face support",
+      "value": "True",
+      "effect": "Engine toggle related to enable ads raycast face support. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugDrawCollisionSummaries",
+      "title": "Debug draw collision summaries",
+      "value": "True",
+      "effect": "Engine toggle related to debug draw collision summaries. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimDisableWarmStarting",
+      "title": "Debug sim disable warm starting",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim disable warm starting. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimLevitationNormalPD2",
+      "title": "Debug sim levitation normal pd2",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim levitation normal pd2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimPrimalProfileLabels",
+      "title": "Debug sim primal profile labels",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim primal profile labels. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagHumanoidReplicateSimulated2",
+      "title": "Humanoid replicate simulated2",
+      "value": "True",
+      "effect": "Engine toggle related to humanoid replicate simulated2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagHumanoidScaleTightWriteGate",
+      "title": "Humanoid scale tight write gate",
+      "value": "True",
+      "effect": "Engine toggle related to humanoid scale tight write gate. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagVoxelizerDisableTerrainSIMD",
+      "title": "Voxelizer disable terrain simd",
+      "value": "True",
+      "effect": "Engine toggle related to voxelizer disable terrain simd. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagDebugDoNotLoadHumanoidSounds",
+      "title": "Debug do not load humanoid sounds",
+      "value": "True",
+      "effect": "Engine toggle related to debug do not load humanoid sounds. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagSimSolverWaterContactForces2",
+      "title": "Sim solver water contact forces2",
+      "value": "True",
+      "effect": "Engine toggle related to sim solver water contact forces2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagSimplifyCameraTryZoomExtents",
+      "title": "Simplify camera try zoom extents",
+      "value": "True",
+      "effect": "Engine toggle related to simplify camera try zoom extents. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagFixTransparentHumanoidOverlay",
+      "title": "Fix transparent humanoid overlay",
+      "value": "True",
+      "effect": "Engine toggle related to fix transparent humanoid overlay. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimMoveEventsToFixedStep",
+      "title": "Debug sim move events to fixed step",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim move events to fixed step. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimPrimalForce240HzParts",
+      "title": "Debug sim primal force240 hz parts",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim primal force240 hz parts. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagAuroraIgnoreNonRootPartPhysics",
+      "title": "Aurora ignore non root part physics",
+      "value": "True",
+      "effect": "Engine toggle related to aurora ignore non root part physics. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagDebugHumanoidNewPhysicsEnabled",
+      "title": "Debug humanoid new physics enabled",
+      "value": "True",
+      "effect": "Engine toggle related to debug humanoid new physics enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagSimCSGLargeAssetEnableFallback",
+      "title": "Sim csglarge asset enable fallback",
+      "value": "True",
+      "effect": "Engine toggle related to sim csglarge asset enable fallback. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagSimEnablePhysicsActivitySensor",
+      "title": "Sim enable physics activity sensor",
+      "value": "True",
+      "effect": "Engine toggle related to sim enable physics activity sensor. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagHumanoidSkipMeshPartJointOffset",
+      "title": "Humanoid skip mesh part joint offset",
+      "value": "True",
+      "effect": "Engine toggle related to humanoid skip mesh part joint offset. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagPCLRefactorFixR6MissingHumanoid",
+      "title": "Pclrefactor fix r6 missing humanoid",
+      "value": "True",
+      "effect": "Engine toggle related to pclrefactor fix r6 missing humanoid. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimPrimalFullPositionError",
+      "title": "Debug sim primal full position error",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim primal full position error. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimulateExceptionAtStartup",
+      "title": "Debug simulate exception at startup",
+      "value": "True",
+      "effect": "Engine toggle related to debug simulate exception at startup. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugTerrainSimplifiedSDFMesher",
+      "title": "Debug terrain simplified sdfmesher",
+      "value": "True",
+      "effect": "Engine toggle related to debug terrain simplified sdfmesher. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagEarlyReturnForPhysicsProperties",
+      "title": "Early return for physics properties",
+      "value": "True",
+      "effect": "Engine toggle related to early return for physics properties. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagHumanoidRigDescriptionDebugDraw",
+      "title": "Humanoid rig description debug draw",
+      "value": "True",
+      "effect": "Engine toggle related to humanoid rig description debug draw. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagSimEditableMeshDisableRendering",
+      "title": "Sim editable mesh disable rendering",
+      "value": "True",
+      "effect": "Engine toggle related to sim editable mesh disable rendering. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagWeldRigidEnableSkinningProperty",
+      "title": "Weld rigid enable skinning property",
+      "value": "True",
+      "effect": "Engine toggle related to weld rigid enable skinning property. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagUseFixedSimulationDefaultEnabled",
+      "title": "Use fixed simulation default enabled",
+      "value": "True",
+      "effect": "Engine toggle related to use fixed simulation default enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimLDLProgramPrintExecStats",
+      "title": "Debug sim ldlprogram print exec stats",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim ldlprogram print exec stats. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimPrimalConvergenceLogging",
+      "title": "Debug sim primal convergence logging",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim primal convergence logging. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimulateExceptionAtShutdown",
+      "title": "Debug simulate exception at shutdown",
+      "value": "True",
+      "effect": "Engine toggle related to debug simulate exception at shutdown. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagPartiallyCompressPhysicsPackets2",
+      "title": "Partially compress physics packets2",
+      "value": "True",
+      "effect": "Engine toggle related to partially compress physics packets2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagSimEditableImageDisableRendering",
+      "title": "Sim editable image disable rendering",
+      "value": "True",
+      "effect": "Engine toggle related to sim editable image disable rendering. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagDebugSimForceAdaptiveTimeStepping",
+      "title": "Debug sim force adaptive time stepping",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim force adaptive time stepping. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagFixHumanoidNameOcclusionCacheTime",
+      "title": "Fix humanoid name occlusion cache time",
+      "value": "True",
+      "effect": "Engine toggle related to fix humanoid name occlusion cache time. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "FFlagReplacePhysicsStatsWhenISREnabled",
+      "title": "Replace physics stats when isrenabled",
+      "value": "True",
+      "effect": "Engine toggle related to replace physics stats when isrenabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimDisableSORAndForceDamping",
+      "title": "Debug sim disable sorand force damping",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim disable sorand force damping. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Physics",
+      "name": "DFFlagDebugSimLDLProgramPrintBuildStats",
+      "title": "Debug sim ldlprogram print build stats",
+      "value": "True",
+      "effect": "Engine toggle related to debug sim ldlprogram print build stats. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagEXPCHAT878",
+      "title": "Expchat878",
+      "value": "True",
+      "effect": "Engine toggle related to expchat878. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagVoiceChat4",
+      "title": "Voice chat4",
+      "value": "True",
+      "effect": "Engine toggle related to voice chat4. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagNoOpChatAPI",
+      "title": "No op chat api",
+      "value": "True",
+      "effect": "Engine toggle related to no op chat api. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagDebugSafeChat",
+      "title": "Debug safe chat",
+      "value": "True",
+      "effect": "Engine toggle related to debug safe chat. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagEnableGuiDevEnv",
+      "title": "Enable gui dev env",
+      "value": "True",
+      "effect": "Engine toggle related to enable gui dev env. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagEnableRequireRbx",
+      "title": "Enable require rbx",
+      "value": "True",
+      "effect": "Engine toggle related to enable require rbx. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagUserCameraToggle",
+      "title": "User camera toggle",
+      "value": "True",
+      "effect": "Engine toggle related to user camera toggle. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagSCMGetChatGroups",
+      "title": "Scmget chat groups",
+      "value": "True",
+      "effect": "Engine toggle related to scmget chat groups. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagDebugDontRenderUI",
+      "title": "Debug dont render ui",
+      "value": "True",
+      "effect": "Engine toggle related to debug dont render ui. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagNewCameraControls",
+      "title": "New camera controls",
+      "value": "True",
+      "effect": "Engine toggle related to new camera controls. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagUseVoiceAttention",
+      "title": "Use voice attention",
+      "value": "True",
+      "effect": "Engine toggle related to use voice attention. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagUserCameraInputDt",
+      "title": "User camera input dt",
+      "value": "True",
+      "effect": "Engine toggle related to user camera input dt. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagRelativeGuiEnable5",
+      "title": "Relative gui enable5",
+      "value": "True",
+      "effect": "Engine toggle related to relative gui enable5. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagUserVRCameraZoomFix",
+      "title": "User vrcamera zoom fix",
+      "value": "True",
+      "effect": "Engine toggle related to user vrcamera zoom fix. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagUserVRFollowCamera2",
+      "title": "User vrfollow camera2",
+      "value": "True",
+      "effect": "Engine toggle related to user vrfollow camera2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagBadgesWriteDisabled",
+      "title": "Badges write disabled",
+      "value": "True",
+      "effect": "Engine toggle related to badges write disabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagSupportOrthoCamera4",
+      "title": "Support ortho camera4",
+      "value": "True",
+      "effect": "Engine toggle related to support ortho camera4. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagEnableCrossExpVoice3",
+      "title": "Enable cross exp voice3",
+      "value": "True",
+      "effect": "Engine toggle related to enable cross exp voice3. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagUpgradeCameraOnPaste",
+      "title": "Upgrade camera on paste",
+      "value": "True",
+      "effect": "Engine toggle related to upgrade camera on paste. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagUserVRVehicleCamera2",
+      "title": "User vrvehicle camera2",
+      "value": "True",
+      "effect": "Engine toggle related to user vrvehicle camera2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagVoiceForceRunOnLeave",
+      "title": "Voice force run on leave",
+      "value": "True",
+      "effect": "Engine toggle related to voice force run on leave. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagChatReconcileAccess2",
+      "title": "Chat reconcile access2",
+      "value": "True",
+      "effect": "Engine toggle related to chat reconcile access2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagBubbleChatSettingsApi",
+      "title": "Bubble chat settings api",
+      "value": "True",
+      "effect": "Engine toggle related to bubble chat settings api. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagEnableAvatarCreation5",
+      "title": "Enable avatar creation5",
+      "value": "True",
+      "effect": "Engine toggle related to enable avatar creation5. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagEnableCameraByDefault",
+      "title": "Enable camera by default",
+      "value": "True",
+      "effect": "Engine toggle related to enable camera by default. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagEnableFontSubsystem14",
+      "title": "Enable font subsystem14",
+      "value": "True",
+      "effect": "Engine toggle related to enable font subsystem14. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagEnableQuickGameLaunch",
+      "title": "Enable quick game launch",
+      "value": "True",
+      "effect": "Engine toggle related to enable quick game launch. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagUserChatValidateFirst",
+      "title": "User chat validate first",
+      "value": "True",
+      "effect": "Engine toggle related to user chat validate first. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagVoiceFixRejoinFailure",
+      "title": "Voice fix rejoin failure",
+      "value": "True",
+      "effect": "Engine toggle related to voice fix rejoin failure. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagVoiceHandleSfuDetails",
+      "title": "Voice handle sfu details",
+      "value": "True",
+      "effect": "Engine toggle related to voice handle sfu details. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagEnableRequireRbxLibMP",
+      "title": "Enable require rbx lib mp",
+      "value": "True",
+      "effect": "Engine toggle related to enable require rbx lib mp. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagUITextureUncompressed",
+      "title": "Uitexture uncompressed",
+      "value": "True",
+      "effect": "Engine toggle related to uitexture uncompressed. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagDebugForceChatDisabled",
+      "title": "Debug force chat disabled",
+      "value": "True",
+      "effect": "Engine toggle related to debug force chat disabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagEnableSystemFontCheck2",
+      "title": "Enable system font check2",
+      "value": "True",
+      "effect": "Engine toggle related to enable system font check2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagSupportOrthoCameraApi2",
+      "title": "Support ortho camera api2",
+      "value": "True",
+      "effect": "Engine toggle related to support ortho camera api2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagTextChatReceivePolicy2",
+      "title": "Text chat receive policy2",
+      "value": "True",
+      "effect": "Engine toggle related to text chat receive policy2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagTextChatWindowUseCache",
+      "title": "Text chat window use cache",
+      "value": "True",
+      "effect": "Engine toggle related to text chat window use cache. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagUserRemoveTheCameraApi",
+      "title": "User remove the camera api",
+      "value": "True",
+      "effect": "Engine toggle related to user remove the camera api. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagVoiceChatDomain_194846",
+      "title": "Voice chat domain 194846",
+      "value": "True",
+      "effect": "Engine toggle related to voice chat domain 194846. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagVoiceChatSdpTemplateV2",
+      "title": "Voice chat sdp template v2",
+      "value": "True",
+      "effect": "Engine toggle related to voice chat sdp template v2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagVoiceDisconnectSignals",
+      "title": "Voice disconnect signals",
+      "value": "True",
+      "effect": "Engine toggle related to voice disconnect signals. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagVoiceStreamSwitching17",
+      "title": "Voice stream switching17",
+      "value": "True",
+      "effect": "Engine toggle related to voice stream switching17. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagVoiceUseWebRTCSession6",
+      "title": "Voice use web rtcsession6",
+      "value": "True",
+      "effect": "Engine toggle related to voice use web rtcsession6. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagDebugVoiceChatPosionV1",
+      "title": "Debug voice chat posion v1",
+      "value": "True",
+      "effect": "Engine toggle related to debug voice chat posion v1. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagDebugVoiceProfilerTags",
+      "title": "Debug voice profiler tags",
+      "value": "True",
+      "effect": "Engine toggle related to debug voice profiler tags. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagEnableTextChatPresets9",
+      "title": "Enable text chat presets9",
+      "value": "True",
+      "effect": "Engine toggle related to enable text chat presets9. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagDebugVoiceChatRobloxCli",
+      "title": "Debug voice chat roblox cli",
+      "value": "True",
+      "effect": "Engine toggle related to debug voice chat roblox cli. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagEnableWebViewParamsType",
+      "title": "Enable web view params type",
+      "value": "True",
+      "effect": "Engine toggle related to enable web view params type. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagMomentsUserVoiceCapture",
+      "title": "Moments user voice capture",
+      "value": "True",
+      "effect": "Engine toggle related to moments user voice capture. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "FFlagUserCurrentCameraUpdate",
+      "title": "User current camera update",
+      "value": "True",
+      "effect": "Engine toggle related to user current camera update. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagBadgeServiceEnableStats",
+      "title": "Badge service enable stats",
+      "value": "True",
+      "effect": "Engine toggle related to badge service enable stats. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagDebugFmodUseVoiceDriver",
+      "title": "Debug fmod use voice driver",
+      "value": "True",
+      "effect": "Engine toggle related to debug fmod use voice driver. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagEnableInExpChatRewrite3",
+      "title": "Enable in exp chat rewrite3",
+      "value": "True",
+      "effect": "Engine toggle related to enable in exp chat rewrite3. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagEnableInExpChatSummary6",
+      "title": "Enable in exp chat summary6",
+      "value": "True",
+      "effect": "Engine toggle related to enable in exp chat summary6. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Interface",
+      "name": "DFFlagUITexturePickMipLevels2",
+      "title": "Uitexture pick mip levels2",
+      "value": "True",
+      "effect": "Engine toggle related to uitexture pick mip levels2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagDebugDisplayFPS",
+      "title": "Debug display fps",
+      "value": "True",
+      "effect": "Enables the client FPS display.",
+      "status": "Community reported",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagEnablePreloading",
+      "title": "Enable preloading",
+      "value": "True",
+      "effect": "Engine toggle related to enable preloading. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagDebugLrDisableCache",
+      "title": "Debug lr disable cache",
+      "value": "True",
+      "effect": "Engine toggle related to debug lr disable cache. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagCacheIsLayersEnabled",
+      "title": "Cache is layers enabled",
+      "value": "True",
+      "effect": "Engine toggle related to cache is layers enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagEnableFPSAndFrameTime",
+      "title": "Enable fpsand frame time",
+      "value": "True",
+      "effect": "Engine toggle related to enable fpsand frame time. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagEnableSoundPreloading",
+      "title": "Enable sound preloading",
+      "value": "True",
+      "effect": "Engine toggle related to enable sound preloading. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagEnableDMCTWarmStartJob",
+      "title": "Enable dmctwarm start job",
+      "value": "True",
+      "effect": "Engine toggle related to enable dmctwarm start job. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagLogEnableJobSegmentSink2",
+      "title": "Log enable job segment sink2",
+      "value": "True",
+      "effect": "Engine toggle related to log enable job segment sink2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagAddClientFpsDataToTracer",
+      "title": "Add client fps data to tracer",
+      "value": "True",
+      "effect": "Engine toggle related to add client fps data to tracer. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagTaskSchedulerHeapCompact",
+      "title": "Task scheduler heap compact",
+      "value": "True",
+      "effect": "Engine toggle related to task scheduler heap compact. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagEnablePreloadedFromCache5",
+      "title": "Enable preloaded from cache5",
+      "value": "True",
+      "effect": "Engine toggle related to enable preloaded from cache5. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagLcCacheOptDefaultEnabled4",
+      "title": "Lc cache opt default enabled4",
+      "value": "True",
+      "effect": "Engine toggle related to lc cache opt default enabled4. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagTaskSchedulerPinArbiters2",
+      "title": "Task scheduler pin arbiters2",
+      "value": "True",
+      "effect": "Engine toggle related to task scheduler pin arbiters2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagAudioGetWorldCFrameEnabled",
+      "title": "Audio get world cframe enabled",
+      "value": "True",
+      "effect": "Engine toggle related to audio get world cframe enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagDebugForceStreamingEnabled",
+      "title": "Debug force streaming enabled",
+      "value": "True",
+      "effect": "Engine toggle related to debug force streaming enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagFileCacheDisableFileBuffer",
+      "title": "File cache disable file buffer",
+      "value": "True",
+      "effect": "Engine toggle related to file cache disable file buffer. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagDebugEnableStreamOutToDisk8",
+      "title": "Debug enable stream out to disk8",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable stream out to disk8. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagEnableNetAssetProxiesCache3",
+      "title": "Enable net asset proxies cache3",
+      "value": "True",
+      "effect": "Engine toggle related to enable net asset proxies cache3. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagAnimationClipMemCacheEnabled",
+      "title": "Animation clip mem cache enabled",
+      "value": "True",
+      "effect": "Engine toggle related to animation clip mem cache enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagEnableInExperienceRbxmCache2",
+      "title": "Enable in experience rbxm cache2",
+      "value": "True",
+      "effect": "Engine toggle related to enable in experience rbxm cache2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagTaskSchedulerDetachArbiters4",
+      "title": "Task scheduler detach arbiters4",
+      "value": "True",
+      "effect": "Engine toggle related to task scheduler detach arbiters4. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagDebugGraphicsEnableWireframe",
+      "title": "Debug graphics enable wireframe",
+      "value": "True",
+      "effect": "Engine toggle related to debug graphics enable wireframe. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagDebugForceBasePartCacheAlways",
+      "title": "Debug force base part cache always",
+      "value": "True",
+      "effect": "Engine toggle related to debug force base part cache always. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagForceCompressedFlagCacheWrite",
+      "title": "Force compressed flag cache write",
+      "value": "True",
+      "effect": "Engine toggle related to force compressed flag cache write. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagEnablePendingReceiptsPollingJob",
+      "title": "Enable pending receipts polling job",
+      "value": "True",
+      "effect": "Engine toggle related to enable pending receipts polling job. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagTaskSchedulerPlatformDefaultFps",
+      "title": "Task scheduler platform default fps",
+      "value": "True",
+      "effect": "Engine toggle related to task scheduler platform default fps. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagAddTimerToClientFpsDataInTracer",
+      "title": "Add timer to client fps data in tracer",
+      "value": "True",
+      "effect": "Engine toggle related to add timer to client fps data in tracer. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagAudioSpeechToTextEnableStreaming",
+      "title": "Audio speech to text enable streaming",
+      "value": "True",
+      "effect": "Engine toggle related to audio speech to text enable streaming. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagDebugEnableStreamlineAnnotations",
+      "title": "Debug enable streamline annotations",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable streamline annotations. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagEnableDMCTParallelPropertyWrites",
+      "title": "Enable dmctparallel property writes",
+      "value": "True",
+      "effect": "Engine toggle related to enable dmctparallel property writes. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagAssetPreloadingUrlVersionEnabled",
+      "title": "Asset preloading url version enabled",
+      "value": "True",
+      "effect": "Engine toggle related to asset preloading url version enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagFRMEnableExternalFrameTimeTarget",
+      "title": "Frmenable external frame time target",
+      "value": "True",
+      "effect": "Engine toggle related to frmenable external frame time target. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagDisableSolverLDLCacheMemoryV2Stat",
+      "title": "Disable solver ldlcache memory v2 stat",
+      "value": "True",
+      "effect": "Engine toggle related to disable solver ldlcache memory v2 stat. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "FFlagLuaAppGamesPagePreloadingDisabled",
+      "title": "Lua app games page preloading disabled",
+      "value": "True",
+      "effect": "Engine toggle related to lua app games page preloading disabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Performance",
+      "name": "DFFlagAssetPreloadingUrlVersionEnabled2",
+      "title": "Asset preloading url version enabled2",
+      "value": "True",
+      "effect": "Engine toggle related to asset preloading url version enabled2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugDisableDRS",
+      "title": "Debug disable drs",
+      "value": "True",
+      "effect": "Engine toggle related to debug disable drs. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDrawEnable",
+      "title": "Debug draw enable",
+      "value": "True",
+      "effect": "Engine toggle related to debug draw enable. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagInputDebugEnabled",
+      "title": "Input debug enabled",
+      "value": "True",
+      "effect": "Engine toggle related to input debug enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDrawBvhNodes",
+      "title": "Debug draw bvh nodes",
+      "value": "True",
+      "effect": "Draws broad-volume hierarchy nodes used by collision queries.",
+      "status": "Community reported",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugForceAnisoOff",
+      "title": "Debug force aniso off",
+      "value": "True",
+      "effect": "Engine toggle related to debug force aniso off. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugAdornsDisabled",
+      "title": "Debug adorns disabled",
+      "value": "True",
+      "effect": "Engine toggle related to debug adorns disabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugDisableCodegen",
+      "title": "Debug disable codegen",
+      "value": "True",
+      "effect": "Engine toggle related to debug disable codegen. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDrawBlockNames",
+      "title": "Debug draw block names",
+      "value": "True",
+      "effect": "Engine toggle related to debug draw block names. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugRRForceEligible",
+      "title": "Debug rrforce eligible",
+      "value": "True",
+      "effect": "Engine toggle related to debug rrforce eligible. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDraw3dAudioInfo",
+      "title": "Debug draw3d audio info",
+      "value": "True",
+      "effect": "Engine toggle related to debug draw3d audio info. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugEnableVREmulator",
+      "title": "Debug enable vremulator",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable vremulator. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugForceGenerateHSR",
+      "title": "Debug force generate hsr",
+      "value": "True",
+      "effect": "Engine toggle related to debug force generate hsr. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDrawFlatMidPhase",
+      "title": "Debug draw flat mid phase",
+      "value": "True",
+      "effect": "Engine toggle related to debug draw flat mid phase. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugSlimForceShowSlim",
+      "title": "Debug slim force show slim",
+      "value": "True",
+      "effect": "Engine toggle related to debug slim force show slim. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugNanoProfilerEnable",
+      "title": "Debug nano profiler enable",
+      "value": "True",
+      "effect": "Engine toggle related to debug nano profiler enable. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugForcePacketHashes2",
+      "title": "Debug force packet hashes2",
+      "value": "True",
+      "effect": "Engine toggle related to debug force packet hashes2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugEnableAuroraService",
+      "title": "Debug enable aurora service",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable aurora service. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugForceAdaptiveRadius",
+      "title": "Debug force adaptive radius",
+      "value": "True",
+      "effect": "Engine toggle related to debug force adaptive radius. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagEnableCollectionDebugger",
+      "title": "Enable collection debugger",
+      "value": "True",
+      "effect": "Engine toggle related to enable collection debugger. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugAuroraForceTryAgain",
+      "title": "Debug aurora force try again",
+      "value": "True",
+      "effect": "Engine toggle related to debug aurora force try again. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDrawBroadPhaseAABBs",
+      "title": "Debug draw broad phase aabbs",
+      "value": "True",
+      "effect": "Draws broad-phase physics bounding boxes for debugging.",
+      "status": "Community reported",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugEnableCloseFmodLogs",
+      "title": "Debug enable close fmod logs",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable close fmod logs. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugEnablePhaseTracking",
+      "title": "Debug enable phase tracking",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable phase tracking. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugEnableRomarkService",
+      "title": "Debug enable romark service",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable romark service. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugDrawNavTrussClimbing",
+      "title": "Debug draw nav truss climbing",
+      "value": "True",
+      "effect": "Engine toggle related to debug draw nav truss climbing. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugEnableBootcampPlugin",
+      "title": "Debug enable bootcamp plugin",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable bootcamp plugin. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugStratusForceEligible",
+      "title": "Debug stratus force eligible",
+      "value": "True",
+      "effect": "Engine toggle related to debug stratus force eligible. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDisable180DegreeFlip",
+      "title": "Debug disable180 degree flip",
+      "value": "True",
+      "effect": "Engine toggle related to debug disable180 degree flip. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDisableScriptTimeout",
+      "title": "Debug disable script timeout",
+      "value": "True",
+      "effect": "Engine toggle related to debug disable script timeout. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugNetworkProfilerForce",
+      "title": "Debug network profiler force",
+      "value": "True",
+      "effect": "Engine toggle related to debug network profiler force. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagVisualizeLevitationForces",
+      "title": "Visualize levitation forces",
+      "value": "True",
+      "effect": "Engine toggle related to visualize levitation forces. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugEnableExampleProtocol",
+      "title": "Debug enable example protocol",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable example protocol. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugForceSetInspectorMode",
+      "title": "Debug force set inspector mode",
+      "value": "True",
+      "effect": "Engine toggle related to debug force set inspector mode. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugGraphicsDisableOpenGL",
+      "title": "Debug graphics disable open gl",
+      "value": "True",
+      "effect": "Engine toggle related to debug graphics disable open gl. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugGraphicsDisableVulkan",
+      "title": "Debug graphics disable vulkan",
+      "value": "True",
+      "effect": "Engine toggle related to debug graphics disable vulkan. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugScriptCoverageEnabled",
+      "title": "Debug script coverage enabled",
+      "value": "True",
+      "effect": "Engine toggle related to debug script coverage enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugScriptProfilerEnabled",
+      "title": "Debug script profiler enabled",
+      "value": "True",
+      "effect": "Engine toggle related to debug script profiler enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDrawVolumetricEmitter",
+      "title": "Debug draw volumetric emitter",
+      "value": "True",
+      "effect": "Engine toggle related to debug draw volumetric emitter. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDrawVolumetricPanning",
+      "title": "Debug draw volumetric panning",
+      "value": "True",
+      "effect": "Engine toggle related to debug draw volumetric panning. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugEnableTimelineProfiler",
+      "title": "Debug enable timeline profiler",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable timeline profiler. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugScriptDebuggingEnabled",
+      "title": "Debug script debugging enabled",
+      "value": "True",
+      "effect": "Engine toggle related to debug script debugging enabled. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "FFlagDebugVulkanDisablePreRotate",
+      "title": "Debug vulkan disable pre rotate",
+      "value": "True",
+      "effect": "Engine toggle related to debug vulkan disable pre rotate. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugDisableVTNoiseBlending",
+      "title": "Debug disable vtnoise blending",
+      "value": "True",
+      "effect": "Engine toggle related to debug disable vtnoise blending. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugEnableRemoteProfiling2",
+      "title": "Debug enable remote profiling2",
+      "value": "True",
+      "effect": "Engine toggle related to debug enable remote profiling2. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    },
+    {
+      "category": "Debug",
+      "name": "DFFlagDebugVideoEnableIxpPlaylist",
+      "title": "Debug video enable ixp playlist",
+      "value": "True",
+      "effect": "Engine toggle related to debug video enable ixp playlist. The exact gameplay effect is build- and experience-dependent.",
+      "status": "Name-derived; runtime unverified",
+      "scope": "Client-side"
+    }
+  ]
+}
